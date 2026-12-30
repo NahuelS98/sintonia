@@ -1,4 +1,4 @@
-import { randomUUID } from 'node:crypto';
+import { motor } from './tiempo.ts';
 import { ILUSTRACIONES } from '../compartido/ilustraciones.ts';
 import { validar } from '../compartido/texto.ts';
 import type { Afinidad, Config, ConjuntoPropio, DesafioVista, EstadoJugador, Estimulo, Fase, FilaRanking, JuegoVista, Mecanica, Resultado, RondaVista } from '../compartido/tipos.ts';
@@ -11,8 +11,8 @@ import { agrupar, puestos, puntosGrupo, requeridos, siguientePar, sincronizacion
 import { Relojes, type Reloj } from './relojes.ts';
 import { comentar } from './comentarios.ts';
 
-export interface Tiempos { cuenta: number; presentar: number; revelar: number; grupos: number; sigue: number; logro: number; parejas: number; equivalencia: number; reserva: number }
-export const NORMAL: Tiempos = { cuenta: 3800, presentar: 1600, revelar: 2700, grupos: 7000, sigue: 3200, logro: 7000, parejas: 10000, equivalencia: 20000, reserva: 60000 };
+export interface Tiempos { cuenta: number; presentar: number; revelar: number; grupos: number; sigue: number; logro: number; parejas: number; equivalencia: number; reserva: number; reservaSala: number }
+export const NORMAL: Tiempos = { cuenta: 3800, presentar: 1600, revelar: 2700, grupos: 7000, sigue: 3200, logro: 7000, parejas: 10000, equivalencia: 20000, reserva: 60000, reservaSala: 900000 };
 const RAPIDO: Partial<Tiempos> = { presentar: 500, revelar: 900, grupos: 1800, sigue: 1300, logro: 1500 };
 
 export interface JugadorPartida { id: string; nombre: string; avatar: Avatar; marca: number }
@@ -34,7 +34,7 @@ const no = (error: string): R => ({ ok: false, error });
 const SI: R = { ok: true };
 
 export class Partida {
-  readonly id = randomUUID().slice(0, 8);
+  readonly id = motor.id();
   readonly mecanica: Mecanica;
   readonly coop: boolean;
   readonly cfg: Config;
@@ -61,12 +61,12 @@ export class Partida {
   private retirados = new Set<string>();
   private escribiendo = new Set<string>();
   private ausentes = new Set<string>();
-  private inicio = Date.now();
+  private inicio = motor.ahora();
   private secuencia = 0;
 
   constructor(private op: OpcionesPartida) {
     this.cfg = op.cfg;
-    this.azar = op.azar ?? Math.random;
+    this.azar = op.azar ?? (() => motor.azar());
     this.reglas = REGLAS[op.cfg.modo];
     const n = op.jugadores.length;
     this.mecanica = this.reglas.mecanica(op.cfg, n);
@@ -81,7 +81,7 @@ export class Partida {
 
   // ───────── Flujo ─────────
   empezar() {
-    this.inicio = Date.now();
+    this.inicio = motor.ahora();
     if (this.reglas.relojTotal === 'partida') this.total = this.relojTotal(this.cfg.segundosTotal * 1000);
     this.nuevoDesafio();
   }
@@ -128,7 +128,7 @@ export class Partida {
     this.enFase(p, 'PRESENTING', this.t.presentar, () => this.escribir(p));
   }
   private escribir(p: Pista) {
-    p.fase = 'ANSWERING'; p.desde = Date.now();
+    p.fase = 'ANSWERING'; p.desde = motor.ahora();
     const s = this.reglas.segundos?.(this.contexto) ?? this.cfg.segundos;
     p.limiteDura = s ? s * 1000 : null;
     p.limite = s ? this.relojes.programar(s * 1000, () => { p.limite = null; this.cerrar(p); this.op.cambio(); }) : null;
@@ -138,7 +138,7 @@ export class Partida {
   private pararEscritura(p: Pista) {
     p.limite?.cancelar(); p.limite = null;
     if (this.reglas.relojTotal === 'partida') this.total?.pausar();
-    p.ms += Date.now() - p.desde;
+    p.ms += motor.ahora() - p.desde;
   }
 
   /** Fin oficial de la escritura: desde acá las respuestas pueden viajar a los clientes. */
@@ -252,7 +252,7 @@ export class Partida {
     const actuales = e.tipo === 'palabras' ? [e.a, e.b] : e.tipo === 'ilustraciones' ? nombresIlustracion(e) : [];
     const v = validar(texto, { frases: this.frases, plurales: this.cfg.validacion === 'flexible' ? plurales : null, actuales, usadas: this.cfg.repetir ? [] : p.usadas, prohibidas: this.selector.prohibidas });
     if (!v.ok) return no(v.error);
-    p.respuestas.set(id, { jugador: id, texto: v.texto, clave: v.clave, ms: Date.now() - p.desde });
+    p.respuestas.set(id, { jugador: id, texto: v.texto, clave: v.clave, ms: motor.ahora() - p.desde });
     this.escribiendo.delete(id);
     this.revisar(p);
     this.op.cambio();
@@ -386,7 +386,7 @@ export class Partida {
     const lento = (r: RondaVista) => r.respuestas.reduce((s, x) => s + x.ms, 0);
     const rara = rondas.filter((r) => r.estimulo.tipo === 'pregunta' && !r.logrado && r.respuestas.length > 1).sort((a, b) => lento(b) - lento(a))[0]?.estimulo;
     return {
-      id: this.id, modo: this.cfg.modo, mecanica: this.mecanica, coop: this.coop, parcial, practica: !!this.op.practica, fin: Date.now(), ms: Date.now() - this.inicio, fecha: this.op.fecha,
+      id: this.id, modo: this.cfg.modo, mecanica: this.mecanica, coop: this.coop, parcial, practica: !!this.op.practica, fin: motor.ahora(), ms: motor.ahora() - this.inicio, fecha: this.op.fecha,
       jugadores: this.op.jugadores.map(({ id, nombre, avatar, marca }) => ({ id, nombre, avatar, marca })), ranking, desafios: this.desafios, afinidad, sync,
       logrados: this.reglas.porParejas ? this.desafios.filter((d) => d.logrado).length : this.logrados, total: this.desafios.length, intentos, mejorRacha: this.mejorRacha, mejor: mejores[0] ?? null,
       popular: popular && popular.n > 1 ? popular.t : null, inesperada: rara?.tipo === 'pregunta' ? rara.texto : null, vidasPerdidas: this.vidasPerdidas,

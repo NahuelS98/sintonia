@@ -7,7 +7,7 @@ import { Boton, Hoja, Icono } from './basicos.tsx';
 let base: Promise<string> | null = null;
 /** En localhost el enlace no serviría en un celular: se usa la dirección de la red local. */
 export const direccion = () => (base ??= (async () => {
-  if (!['localhost', '127.0.0.1'].includes(location.hostname)) return location.origin;
+  if (!['localhost', '127.0.0.1'].includes(location.hostname)) return location.origin + location.pathname.replace(/\/(index\.html)?$/, '');
   try { const { ip } = await (await fetch('/api/red')).json(); return ip ? `${location.protocol}//${ip}${location.port ? ':' + location.port : ''}` : location.origin; } catch { return location.origin; }
 })());
 export async function copiar(t: string) {

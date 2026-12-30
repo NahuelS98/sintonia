@@ -11,6 +11,8 @@
 - [x] Tarjetas en tres formatos, resumen de texto, conjuntos propios con CSV y JSON
 - [x] Alto contraste, movimiento reducido, teclado y áreas seguras
 
+- [x] Versión sin servidor propio (Supabase), con las mismas pruebas que la de Node
+
 ## Falta comprobar
 - [ ] iPhone y Android físicos: teclado, vibración, audio, compartir nativo y pantalla encendida
 - [ ] Safari y Firefox

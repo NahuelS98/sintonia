@@ -61,7 +61,7 @@ test('Fiesta con seis: grupos, ranking y resultados', async ({ browser }) => {
   for (let i = 1; i < 6; i++) await unirse(ps[i], cod, noms[i]);
   await ps[0].waitForTimeout(700); await foto(ps[0], '20-sala6'); await empezar(ps);
   for (let r = 0; r < 2; r++) {
-    const resp = ['marea', 'heladito', 'MAREA', 'solcito', 'Heladito', 'Mareá'];
+    const resp = ['xmarea', 'xheladito', 'XMAREA', 'xsolcito', 'Xheladito', 'Xmareá'];
     for (let i = 0; i < 6; i++) { await responder(ps[i], resp[i]); if (i === 2 && !r) await foto(ps[0], '21-mesa6'); }
     if (!r) { await ps[0].waitForTimeout(2000); await foto(ps[0], '22-revela6'); }
     await expect(ps[0].locator('.grupos')).toBeVisible({ timeout: 9000 }); await ps[0].waitForTimeout(500); if (!r) await foto(ps[0], '23-grupos');

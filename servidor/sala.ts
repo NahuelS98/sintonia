@@ -1,4 +1,4 @@
-import { randomBytes, randomUUID } from 'node:crypto';
+import { motor, type Espera } from './tiempo.ts';
 import { colorDistinto, sanearAvatar, type Avatar } from '../compartido/avatares.ts';
 import { CATEGORIAS, FICHAS, sanearConfig } from '../compartido/modos.ts';
 import { limpiar, limpiarNombre, normalizar } from '../compartido/texto.ts';
@@ -10,7 +10,7 @@ import { NORMAL, Partida, type Tiempos } from './partida.ts';
 
 export interface Miembro {
   id: string; llave: string; perfil: string | null; nombre: string; avatar: Avatar; nivel: number;
-  conectado: boolean; listo: boolean; vence: number | null; vencido: boolean; reserva: ReturnType<typeof setTimeout> | null;
+  conectado: boolean; listo: boolean; vence: number | null; vencido: boolean; reserva: Espera | null;
 }
 export type R<T = object> = ({ ok: true } & T) | { ok: false; error: string; motivo?: string };
 const no = (error: string, motivo?: string) => ({ ok: false as const, error, motivo });
@@ -33,6 +33,10 @@ export function sanearConjunto(x: unknown): ConjuntoPropio | null {
   };
 }
 
+export type RegistroSala = Pick<Registro, 'nivel' | 'vista' | 'registrar'>;
+export interface Dependencias { registro: RegistroSala; tiempos?: Tiempos; emitir: (s: Sala) => void; logros?: (id: string, l: string[]) => void; vacia: (s: Sala) => void }
+export interface SalaGuardada { codigo: string; nombre: string; config: Config; fase: Fase; anfitrion: string; orden: string[]; conjunto: ConjuntoPropio | null; resultado: Resultado | null; miembros: Omit<Miembro, 'reserva'>[] }
+
 export class Sala {
   fase: Fase = 'LOBBY';
   miembros: Miembro[] = [];
@@ -41,19 +45,19 @@ export class Sala {
   conjunto: ConjuntoPropio | null = null;
   partida: Partida | null = null;
   resultado: Resultado | null = null;
-  ultimoUso = Date.now();
-  private cuenta: ReturnType<typeof setTimeout> | null = null;
+  ultimoUso = motor.ahora();
+  private cuenta: Espera | null = null;
   private cuentaHasta: number | null = null;
   private pendiente = false;
 
-  constructor(readonly codigo: string, public nombre: string, public config: Config, private dep: { registro: Registro; tiempos?: Tiempos; emitir: (s: Sala) => void; logros?: (id: string, l: string[]) => void; vacia: (s: Sala) => void }) {}
+  constructor(readonly codigo: string, public nombre: string, public config: Config, private dep: Dependencias) {}
 
   private get t() { return this.dep.tiempos ?? NORMAL; }
   /** Varias mutaciones seguidas producen un solo envío. */
   cambio() {
     if (this.pendiente) return;
     this.pendiente = true;
-    setImmediate(() => { this.pendiente = false; this.dep.emitir(this); });
+    motor.pronto(() => { this.pendiente = false; this.dep.emitir(this); });
   }
   de(id: string) { return this.miembros.find((m) => m.id === id); }
   get enPartida() { return this.fase !== 'LOBBY' && this.fase !== 'GAME_FINISHED'; }
@@ -73,7 +77,7 @@ export class Sala {
     const avatar = sanearAvatar(p.avatar, nivel, logros);
     if (color) avatar.color = sanearAvatar({ color }).color;
     avatar.color = this.colorLibre(avatar.color);
-    const m: Miembro = { id: randomUUID().slice(0, 8), llave: randomBytes(18).toString('base64url'), perfil: mio, nombre, avatar, nivel, conectado: true, listo: false, vence: null, vencido: false, reserva: null };
+    const m: Miembro = { id: motor.id(), llave: motor.llave(), perfil: mio, nombre, avatar, nivel, conectado: true, listo: false, vence: null, vencido: false, reserva: null };
     this.miembros.push(m); this.orden.push(m.id);
     this.anfitrion ||= m.id;
     this.cambio();
@@ -99,8 +103,8 @@ export class Sala {
   desconectar(id: string) {
     const m = this.de(id);
     if (!m || !m.conectado) return;
-    m.conectado = false; m.vence = Date.now() + this.t.reserva;
-    m.reserva = setTimeout(() => this.vencer(m), this.t.reserva);
+    m.conectado = false; // En la sala se espera más: es común salir un rato a mandar la invitación.
+    this.reservar(m, this.enPartida ? this.t.reserva : this.t.reservaSala);
     this.partida?.ausente(id, true);
     // De a dos la partida se detiene hasta que vuelva.
     if (this.partida && this.miembros.length === 2) this.partida.pausar();
@@ -108,10 +112,11 @@ export class Sala {
     if (this.fase === 'COUNTDOWN') this.cancelarCuenta();
     this.cambio();
   }
+  private reservar(m: Miembro, ms: number) { m.vence = motor.ahora() + ms; m.reserva = motor.esperar(() => this.vencer(m), ms); }
   volver(id: string) {
     const m = this.de(id);
     if (!m) return false;
-    if (m.reserva) clearTimeout(m.reserva);
+    if (m.reserva) motor.cancelar(m.reserva);
     Object.assign(m, { conectado: true, vence: null, vencido: false, reserva: null });
     this.partida?.ausente(id, false);
     if (this.partida && (this.miembros.length > 2 || this.conectados.length === 2)) this.partida.reanudar();
@@ -138,7 +143,7 @@ export class Sala {
   sacar(id: string) {
     const m = this.de(id);
     if (!m) return;
-    if (m.reserva) clearTimeout(m.reserva);
+    if (m.reserva) motor.cancelar(m.reserva);
     if (this.anfitrion === id) this.pasarCorona();
     this.miembros = this.miembros.filter((x) => x.id !== id);
     this.orden = this.orden.filter((x) => x !== id);
@@ -225,13 +230,13 @@ export class Sala {
     const x = this.impedimento();
     if (x) { this.cambio(); return no(x); }
     this.fase = 'COUNTDOWN';
-    this.cuentaHasta = Date.now() + this.t.cuenta;
-    this.cuenta = setTimeout(() => this.arrancar(), this.t.cuenta);
+    this.cuentaHasta = motor.ahora() + this.t.cuenta;
+    this.cuenta = motor.esperar(() => this.arrancar(), this.t.cuenta);
     this.cambio();
     return SI;
   }
   private cancelarCuenta() {
-    if (this.cuenta) clearTimeout(this.cuenta);
+    if (this.cuenta) motor.cancelar(this.cuenta);
     this.cuenta = null; this.cuentaHasta = null; this.fase = 'LOBBY';
   }
   private arrancar() {
@@ -239,7 +244,7 @@ export class Sala {
     this.fase = 'ANSWERING'; // la fase fina la informa la partida
     this.resultado = null;
     this.perfilesIdos.clear();
-    if (this.config.modo === 'parejas' && this.config.parejas === 'azar') this.orden = mezclar(this.orden, Math.random);
+    if (this.config.modo === 'parejas' && this.config.parejas === 'azar') this.orden = mezclar(this.orden, () => motor.azar());
     const fecha = fechaDe();
     const p = new Partida({
       cfg: this.config, orden: [...this.orden], fecha, conjunto: this.conjunto, tiempos: this.dep.tiempos,
@@ -271,9 +276,20 @@ export class Sala {
     return SI;
   }
   cerrar() {
-    if (this.cuenta) clearTimeout(this.cuenta);
-    this.miembros.forEach((m) => m.reserva && clearTimeout(m.reserva));
+    if (this.cuenta) motor.cancelar(this.cuenta);
+    this.miembros.forEach((m) => m.reserva && motor.cancelar(m.reserva));
     this.partida?.cancelar();
+  }
+  /** Copia de la sala fuera de partida, para guardarla y seguir después. */
+  volcar(): SalaGuardada {
+    return structuredClone({ codigo: this.codigo, nombre: this.nombre, config: this.config, fase: this.fase, anfitrion: this.anfitrion, orden: this.orden, conjunto: this.conjunto, resultado: this.resultado, miembros: this.miembros.map(({ reserva: _r, ...m }) => m) });
+  }
+  static restaurar(g: SalaGuardada, dep: Dependencias): Sala {
+    const s = new Sala(g.codigo, g.nombre, g.config, dep);
+    Object.assign(s, { fase: g.fase, anfitrion: g.anfitrion, orden: [...g.orden], conjunto: g.conjunto, resultado: g.resultado });
+    s.miembros = g.miembros.map((m) => ({ ...m, reserva: null }));
+    for (const m of s.miembros) if (m.vence) s.reservar(m, m.vence - motor.ahora());
+    return s;
   }
   private marca(m: Miembro) {
     const iguales = this.miembros.filter((x) => normalizar(x.nombre) === normalizar(m.nombre));
@@ -287,7 +303,7 @@ export class Sala {
       jugadores: this.miembros.map((m) => ({ id: m.id, nombre: m.nombre, avatar: m.avatar, nivel: m.nivel, conectado: m.conectado, listo: m.listo, anfitrion: m.id === this.anfitrion, vence: m.vence, vencido: m.vencido, marca: this.marca(m) })),
       conjunto: this.conjunto && { nombre: this.conjunto.nombre, palabras: this.conjunto.palabras.length, pares: this.conjunto.pares.length, preguntas: this.conjunto.preguntas.length },
       impedimento: this.enPartida ? null : this.impedimento(), cuentaHasta: this.cuentaHasta, pausa: caido ? { jugador: caido.id, hasta: caido.vence! } : null,
-      juego, resultado: this.enPartida ? null : this.resultado, ahora: Date.now(),
+      juego, resultado: this.enPartida ? null : this.resultado, ahora: motor.ahora(),
     };
   }
 }

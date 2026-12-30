@@ -41,6 +41,19 @@ En `http://` sin candado los navegadores desactivan compartir, vibrar o mantener
 
 ## Publicar en internet
 
+### Supabase y GitHub Pages (la versión en uso)
+
+La página está en GitHub Pages (rama `gh-pages`) y las salas en Supabase, sin servidor propio. Usa el mismo motor: `servidor/nube.ts` guarda los eventos de cada sala y los vuelve a recorrer en cada pedido.
+
+1. `supabase/migrations/001_inicio.sql` crea las tablas.
+2. `npm run nube` arma `supabase/juego.js`, el código de la función `juego` (se publica sin verificación de JWT: cada jugador se identifica con su llave).
+3. `.env.supabase` tiene la dirección y la clave pública del proyecto.
+4. `npm run build:web` arma la página en `dist-web/`, que se sube a la rama `gh-pages`.
+
+Los proyectos gratuitos de Supabase se pausan tras varios días sin uso y se reactivan desde su panel.
+
+### Con un servidor propio
+
 Hace falta un servicio que mantenga un proceso de Node corriendo y admita WebSockets. Un alojamiento de páginas estáticas no alcanza.
 
 - **Render**: subí el proyecto a GitHub, creá un *Blueprint* y elegí el repositorio; `render.yaml` ya trae la configuración. En planes gratuitos el servicio suele dormirse sin uso y el disco no es permanente, así que las estadísticas se pueden perder. Revisá las condiciones vigentes.

@@ -1,1 +1,1 @@
-{ "name": "SINTONÍA", "short_name": "SINTONÍA", "start_url": "/", "display": "standalone", "orientation": "portrait", "background_color": "#15152B", "theme_color": "#15152B", "icons": [{ "src": "/icono.svg", "sizes": "any", "type": "image/svg+xml" }] }
+{ "name": "SINTONÍA", "short_name": "SINTONÍA", "start_url": "./", "display": "standalone", "orientation": "portrait", "background_color": "#15152B", "theme_color": "#15152B", "icons": [{ "src": "./icono.svg", "sizes": "any", "type": "image/svg+xml" }] }

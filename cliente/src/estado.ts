@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { io } from 'socket.io-client';
+import { conexion } from '#conexion';
 import type { Ack, Config, ConjuntoPropio, PerfilVista, SalaVista } from '../../compartido/tipos.ts';
 import { local, type Ajustes, type PerfilLocal } from './local.ts';
 
@@ -31,14 +31,12 @@ export const usar = create<Estado>((set, get) => ({
 }));
 
 // ───────── Conexión ─────────
-export const socket = io({ transports: ['websocket', 'polling'], reconnectionDelay: 400, reconnectionDelayMax: 3000 });
-
 /** Diferencia con el reloj del servidor. La demora de red sólo puede achicarla, así que vale la mayor vista. */
 let desfase = -Infinity;
 export const ahora = () => Date.now() + (Number.isFinite(desfase) ? desfase : 0);
 
 export async function pedir<T = object>(ev: string, datos: object = {}): Promise<Ack<T>> {
-  try { return (await socket.timeout(7000).emitWithAck(ev, datos)) as Ack<T>; }
+  try { return (await conexion.pedir(ev, datos)) as Ack<T>; }
   catch { return { ok: false, error: 'No hay conexión con el servidor. Probá de nuevo.', motivo: 'conexion' }; }
 }
 /** Pide algo y muestra el error si falla. */
@@ -73,7 +71,7 @@ export async function entrarSala(codigo: string) {
 }
 export async function salirSala() { await pedir('salir'); salirLocal(); void traerPerfil(); }
 
-socket.on('connect', async () => {
+conexion.on('connect', async () => {
   desfase = -Infinity;
   usar.setState({ conectado: true });
   const s = local.sesion();
@@ -84,16 +82,16 @@ socket.on('connect', async () => {
   }
   void traerPerfil();
 });
-socket.on('disconnect', () => usar.setState({ conectado: false }));
-socket.on('sala', (sala: SalaVista) => {
+conexion.on('disconnect', () => usar.setState({ conectado: false }));
+conexion.on('sala', (sala: SalaVista) => {
   if (!local.sesion() && usar.getState().pantalla !== 'crear' && usar.getState().pantalla !== 'unirse') return;
   desfase = Math.max(desfase, sala.ahora - Date.now());
   const antes = usar.getState().sala;
   usar.setState({ sala });
   if (sala.resultado && sala.resultado.id !== antes?.resultado?.id) void traerPerfil();
 });
-socket.on('logros', (l: string[]) => usar.setState((s) => ({ logros: [...s.logros, ...l] })));
-socket.on('expulsado', () => salirLocal('El anfitrión te sacó de la sala.'));
-socket.on('reemplazada', () => salirLocal('Abriste la partida en otra pestaña.'));
+conexion.on('logros', (l: string[]) => usar.setState((s) => ({ logros: [...s.logros, ...l] })));
+conexion.on('expulsado', () => salirLocal('El anfitrión te sacó de la sala.'));
+conexion.on('reemplazada', () => salirLocal('Abriste la partida en otra pestaña.'));
 // Al volver del segundo plano el navegador puede tardar en notar el corte.
-document.addEventListener('visibilitychange', () => { if (!document.hidden && !socket.connected) socket.connect(); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden && !conexion.activa) conexion.conectar(); });

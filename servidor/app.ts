@@ -4,6 +4,7 @@ import { networkInterfaces } from 'node:os';
 import { extname, join, normalize, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Server, type Socket } from 'socket.io';
+import { ACCIONES } from './acciones.ts';
 import { abrirAlmacen, type Almacen } from './almacen.ts';
 import { Registro } from './estadisticas.ts';
 import type { Tiempos } from './partida.ts';
@@ -83,8 +84,6 @@ export async function crearServidor(op: Opciones = {}) {
         sala.ultimoUso = Date.now();
         return fn(sala, d);
       });
-    const enPartida = (ev: string, fn: (p: NonNullable<Sala['partida']>, d: Record<string, unknown>) => R<object> | void) =>
-      enSala(ev, (s, d) => (s.partida ? fn(s.partida, d) : { ok: false, error: 'La partida ya terminó.' }));
 
     al('crear', (d) => {
       const s = salas.crear(d.nombre, d.config);
@@ -121,28 +120,13 @@ export async function crearServidor(op: Opciones = {}) {
     });
     al('perfil', (d) => ({ ok: true, ...(typeof d.id === 'string' && /^[\w-]{16,64}$/.test(d.id) ? registro.vista(d.id) : {}) }));
 
-    enSala('cambiarPerfil', (s, d) => s.perfil(yo, d));
-    enSala('configurar', (s, d) => s.configurar(yo, d.config, d.conjunto, d.nombre));
-    enSala('listo', (s, d) => s.listo(yo, d.si === true));
-    enSala('iniciar', (s) => s.iniciar(yo));
-    enSala('revancha', (s) => s.revancha(yo));
-    enSala('aLobby', (s) => s.aLobby(yo));
-    enSala('expulsar', (s, d) => {
-      const x = enchufes.get(String(d.jugador));
-      const r = s.expulsar(yo, d.jugador);
-      if (r.ok && x) { enchufes.delete(String(d.jugador)); x.emit('expulsado'); }
+    for (const [ev, fn] of Object.entries(ACCIONES)) enSala(ev, (s, d) => {
+      const x = ev === 'expulsar' ? enchufes.get(String(d.jugador)) : undefined;
+      const r = fn(s, yo, d);
+      if (x && r && r.ok) { enchufes.delete(String(d.jugador)); x.emit('expulsado'); }
       return r;
     });
-    enSala('intercambiar', (s, d) => s.intercambiar(yo, d.a, d.b));
-    enSala('continuarSin', (s, d) => s.continuarSin(yo, d.jugador));
-    enSala('terminar', (s) => s.terminar(yo));
     enSala('salir', () => { soltar(true); });
-
-    enPartida('responder', (p, d) => p.responder(yo, d.ronda, d.texto));
-    enPartida('escribe', (p, d) => p.escribe(yo, d.si === true));
-    enPartida('continuar', (p) => p.continuar(yo));
-    enPartida('equivaler', (p, d) => p.equivaler(yo, d.acepta === true));
-    enPartida('saltar', (p) => p.saltar(yo));
 
     socket.on('disconnect', () => soltar(false));
   });

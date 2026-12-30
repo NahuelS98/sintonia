@@ -1,5 +1,6 @@
 import { mkdirSync } from 'node:fs';
 import { dirname } from 'node:path';
+import { AlmacenMemoria } from './almacen-memoria.ts';
 
 /** Guarda documentos JSON por (tabla, clave). Para pasar a PostgreSQL alcanza con otra implementación de esta interfaz. */
 export interface Almacen {
@@ -8,13 +9,6 @@ export interface Almacen {
   /** Documentos cuya clave empieza con el prefijo. */
   listar<T>(tabla: string, prefijo: string): { clave: string; dato: T }[];
   cerrar(): void;
-}
-export class AlmacenMemoria implements Almacen {
-  private m = new Map<string, string>();
-  leer<T>(t: string, k: string) { const v = this.m.get(`${t}/${k}`); return v ? (JSON.parse(v) as T) : null; }
-  guardar(t: string, k: string, d: unknown) { this.m.set(`${t}/${k}`, JSON.stringify(d)); }
-  listar<T>(t: string, p: string) { const pre = `${t}/${p}`; return [...this.m].filter(([k]) => k.startsWith(pre)).map(([k, v]) => ({ clave: k.slice(t.length + 1), dato: JSON.parse(v) as T })); }
-  cerrar() {}
 }
 /** SQLite incluido en Node (>= 22.13): no hay nada que compilar. */
 export async function abrirAlmacen(ruta: string): Promise<Almacen> {

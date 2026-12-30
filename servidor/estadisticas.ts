@@ -1,3 +1,4 @@
+import { motor } from './tiempo.ts';
 import { nivelDe, XP } from '../compartido/progreso.ts';
 import type { Avatar } from '../compartido/avatares.ts';
 import type { Compartida, DiarioRegistro, Estadisticas, PerfilVista, Resultado, RondaVista } from '../compartido/tipos.ts';
@@ -8,8 +9,8 @@ const sumar = (o: Record<string, number>, k: string, n = 1) => { o[k] = (Object.
 /** Conserva las claves más usadas para que el documento no crezca sin fin. */
 const podar = (o: Record<string, number>, max = 300) => Object.keys(o).length <= max ? o : Object.fromEntries(Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, max / 2));
 
-export const ZONA = process.env.ZONA_HORARIA ?? 'America/Montevideo';
-export const fechaDe = (ms = Date.now()) => new Intl.DateTimeFormat('en-CA', { timeZone: ZONA, year: 'numeric', month: '2-digit', day: '2-digit' }).format(ms);
+export const ZONA = globalThis.process?.env?.ZONA_HORARIA ?? 'America/Montevideo';
+export const fechaDe = (ms = motor.ahora()) => new Intl.DateTimeFormat('en-CA', { timeZone: ZONA, year: 'numeric', month: '2-digit', day: '2-digit' }).format(ms);
 export const ayerDe = (f: string) => new Date(Date.parse(f + 'T12:00:00Z') - 864e5).toISOString().slice(0, 10);
 const semanaDe = (f: string) => { const d = new Date(f + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7)); return d.toISOString().slice(0, 10); };
 

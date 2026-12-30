@@ -2,13 +2,17 @@ import { afterAll, afterEach, beforeAll, describe, expect, it } from 'vitest';
 import type { Config, ModoId, SalaVista } from '../compartido/tipos.ts';
 import { crearServidor } from '../servidor/app.ts';
 import { Bot, CORTO } from './cliente.ts';
+import { BotNube, nubeLocal } from './cliente-nube.ts';
 
-let srv: Awaited<ReturnType<typeof crearServidor>>;
+// Las mismas pruebas contra las dos versiones del servidor.
+describe.each(['node', 'supabase'] as const)('%s', (version) => {
+let srv: Awaited<ReturnType<typeof crearServidor>> | null = null;
+const nube = nubeLocal();
 let bots: Bot[] = [];
-beforeAll(async () => { srv = await crearServidor({ tiempos: CORTO }); });
-afterAll(() => srv.cerrar());
+beforeAll(async () => { if (version === 'node') srv = await crearServidor({ tiempos: CORTO }); });
+afterAll(() => srv?.cerrar());
 afterEach(() => { bots.forEach((b) => b.cortar()); bots = []; });
-const bot = (n: string) => { const b = new Bot(srv.puerto, n); bots.push(b); return b; };
+const bot = (n: string): Bot => { const b = srv ? new Bot(srv.puerto, n) : new BotNube(nube, n); bots.push(b); return b; };
 
 async function mesa(n: number, config: Partial<Config>, conjunto?: object) {
   const js = Array.from({ length: n }, (_, i) => bot(`Jugador ${i + 1}`));
@@ -147,4 +151,5 @@ describe('estadísticas', () => {
     js.forEach((j, i) => (j.piensa = (v) => (v.juego!.intento < 3 ? 'n' + 'ab'[i] + 'c'.repeat(v.juego!.intento) : 'xx'))); await js[0].pedir('revancha'); await js[1].pedir('revancha'); await js[0].hasta((v) => v.juego); expect((await js[0].hasta((v) => v.resultado)).resultado!.practica).toBe(true);
     const q = await js[0].pedir('perfil', { id: js[0].perfil }); expect(q.diario).toEqual(p.diario); expect(q.stats.partidas).toBe(2);
   });
+});
 });

@@ -4,7 +4,7 @@ import type { Config, SalaVista } from '../compartido/tipos.ts';
 import type { Tiempos } from '../servidor/partida.ts';
 
 /** Tiempos cortos para que las pruebas con red real no tarden. */
-export const CORTO: Tiempos = { cuenta: 60, presentar: 25, revelar: 25, grupos: 40, sigue: 30, logro: 40, parejas: 60, equivalencia: 400, reserva: 500 };
+export const CORTO: Tiempos = { cuenta: 60, presentar: 25, revelar: 25, grupos: 40, sigue: 30, logro: 40, parejas: 60, equivalencia: 400, reserva: 500, reservaSala: 1500 };
 
 /** Jugador automatizado: sólo existe en las pruebas, nunca en partidas reales. */
 export class Bot {
@@ -12,9 +12,13 @@ export class Bot {
   /** Decide qué responder a partir de lo que ve. */
   piensa: ((v: SalaVista) => string | null) | null = null;
   private hecha = ''; fugas: string[] = [];
-  constructor(private puerto: number, readonly nombre: string) { this.s = this.abrir(); }
-  private abrir() {
+  constructor(protected puerto: number, readonly nombre: string) { this.s = this.abrir(); }
+  protected abrir() {
     const s = io(`http://localhost:${this.puerto}`, { transports: ['websocket'], forceNew: true, reconnection: false });
+    this.escuchar(s);
+    return s;
+  }
+  protected escuchar(s: Socket) {
     s.on('sala', (v: SalaVista) => {
       this.v = v;
       const j = v.juego;
@@ -27,7 +31,6 @@ export class Bot {
     });
     s.on('logros', (l: string[]) => this.logros.push(...l));
     for (const e of ['expulsado', 'reemplazada']) s.on(e, () => this.eventos.push(e));
-    return s;
   }
   pedir<T = any>(ev: string, d: object = {}): Promise<T> { return this.s.timeout(4000).emitWithAck(ev, d); }
   datos(color = 'rosa') { return { id: this.perfil, nombre: this.nombre, avatar: { color } }; }

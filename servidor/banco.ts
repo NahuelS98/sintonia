@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { readFileSync } from 'node:fs';
+import { DATOS } from './datos.ts';
 import { claveDe, normalizar, type Plurales } from '../compartido/texto.ts';
 import { ILUSTRACIONES } from '../compartido/ilustraciones.ts';
 import type { Config, ConjuntoPropio, Dificultad, Estimulo } from '../compartido/tipos.ts';
@@ -8,13 +8,13 @@ import { azarDe, elegir, type Azar } from './azar.ts';
 interface Base { id: string; categoria: string; dificultad: Exclude<Dificultad, 'mixta'>; activo: boolean }
 export interface Palabra extends Base { texto: string }
 export interface Par extends Base { a: string; b: string }
-const cargar = <T extends Base>(n: string): T[] => (JSON.parse(readFileSync(new URL(`../datos/${n}.json`, import.meta.url), 'utf8')) as T[]).filter((x) => x.activo);
+const cargar = <T extends Base>(l: unknown): T[] => (l as T[]).filter((x) => x.activo);
 
-export const palabras = cargar<Palabra>('palabras');
-export const pares = cargar<Par>('pares');
-export const preguntasPareja = cargar<Palabra>('preguntas_pareja');
-export const preguntasGrupo = cargar<Palabra>('preguntas_grupo');
-export const plurales: Plurales = JSON.parse(readFileSync(new URL('../datos/plurales.json', import.meta.url), 'utf8'));
+export const palabras = cargar<Palabra>(DATOS.palabras);
+export const pares = cargar<Par>(DATOS.pares);
+export const preguntasPareja = cargar<Palabra>(DATOS.pareja);
+export const preguntasGrupo = cargar<Palabra>(DATOS.grupo);
+export const plurales: Plurales = DATOS.plurales;
 export const versionCatalogo = createHash('sha1').update(pares.map((p) => p.id).join()).digest('hex').slice(0, 8);
 
 export const claveParDe = (a: string, b: string) => [normalizar(a), normalizar(b)].sort().join('|');
