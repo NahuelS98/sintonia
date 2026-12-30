@@ -1,0 +1,65 @@
+# Una sección por categoría. En cada línea: dificultad: a + b, a + b
+[general]
+facil: frío + nieve, playa + sol, noche + cama, regalo + cumpleaños, verano + agua, lluvia + paraguas, familia + domingo, amor + flor, escuela + lápiz, fuego + calor, noche + estrella, bebé + leche, puerta + llave, viaje + valija, fiesta + música, invierno + frazada, dinero + trabajo, vacaciones + mar, casamiento + anillo, baño + jabón, cocina + olla, jardín + flor, risa + chiste, siesta + almohada, abuela + torta
+media: playa + frutilla, lluvia + libro, cine + invierno, noche + café, viaje + música, lunes + sueño, vecino + ruido, carta + amor, ascensor + espejo, fiesta + silencio, domingo + lluvia, mudanza + recuerdo, secreto + amigo, mapa + tesoro, puente + río, feriado + ruta, infancia + verano, barrio + pelota, foto + abuelo, tren + despedida, hotel + playa, abrazo + aeropuerto, cocina + domingo, bufanda + beso, recreo + campana
+dificil: reloj + bosque, luna + zapato, ventana + silencio, pirámide + caramelo, espejo + tormenta, sombra + música, escalera + sueño, nube + martillo, laberinto + corazón, botón + océano, paciencia + fuego, eco + montaña, azar + destino, puente + mentira, umbral + luz, brújula + amor, invierno + naranja, silencio + nieve, olvido + mar, vértigo + risa
+[animales]
+facil: perro + hueso, gato + ratón, vaca + leche, selva + rayas, abeja + flor, pájaro + jaula, pez + pecera, caballo + campo, mono + banana, conejo + zanahoria, oveja + lana, gallina + huevo, león + melena, hielo + pingüino, araña + tela
+media: camello + desierto, tortuga + carrera, murciélago + cueva, elefante + memoria, loro + pirata, búho + noche, ballena + barco, lobo + luna, delfín + circo, zorro + gallinero, serpiente + manzana, cocodrilo + cartera, carpincho + río, rana + príncipe
+dificil: pulpo + piano, jirafa + ascensor, camaleón + espejo, medusa + paraguas, hormiga + gigante, águila + avión, perezoso + lunes, luciérnaga + ciudad, cisne + espejo, canguro + mochila
+[comidas]
+facil: queso + pan, queso + tomate, carne + fuego, limón + azúcar, leche + chocolate, papa + aceite, huevo + harina, café + medialuna, helado + verano, mate + termo, arroz + pollo, lechuga + tomate, pan + manteca, frutilla + crema, sal + pimienta
+media: dulce de leche + pan, vino + queso, domingo + carbón, sopa + invierno, torta + vela, miel + limón, pescado + limón, aceituna + pizza, cumpleaños + gaseosa, maní + cerveza, banana + leche, hambre + medianoche, canela + arroz, sándwich + viaje, pochoclo + película
+dificil: vinagre + beso, ajo + vampiro, chocolate + tristeza, cebolla + lágrima, picante + valentía, levadura + paciencia, menta + luna, polenta + oro, caramelo + pelea, receta + secreto
+[paises]
+facil: tango + mate, pizza + torre, sushi + samurái, carnaval + samba, tacos + mariachi, canguro + playa, pirámide + camello, queso + reloj, vino + torre, muralla + dragón, toro + flamenco, nieve + vodka
+media: chocolate + montaña, café + esmeralda, tulipán + bicicleta, cerveza + salchicha, llama + montaña, té + reina, elefante + especias, reggae + playa, templo + aceite, vikingo + nieve, desierto + vino, hielo + volcán
+dificil: canal + sombrero, violín + castillo, fado + océano, fiordo + salmón, lana + isla, diamante + safari, gaita + lago, alfombra + té, robot + templo
+[ciudades]
+facil: torre + amor, taxi + rascacielos, góndola + agua, coliseo + pasta, obelisco + tango, playa + casino, rambla + mate, reloj + lluvia, lago + chocolate, Cristo + playa
+media: estatua + río, ruleta + desierto, cine + colina, canal + bicicleta, puente + niebla, vino + acequia, muro + arte, faro + adoquines, lobo marino + alfajor, ópera + puerto, fin del mundo + nieve, tranvía + colina
+dificil: jazz + pantano, bazar + mezquita, volcán + ruina, máscara + góndola, altura + terraza, neón + templo, murallas + Caribe, rascacielos + camello
+[deportes]
+facil: pelota + red, raqueta + red, agua + gorra, guante + ring, bicicleta + montaña, aro + pelota, nieve + tabla, ola + tabla, medalla + podio, pista + zapatillas, caballo + salto, arco + flecha
+media: silencio + tablero, casco + velocidad, traje + espada, sudor + espejo, vestuario + grito, lluvia + carrera, bandera + podio, cuerda + montaña, reloj + pileta, hielo + escoba, hoyo + pasto, tanque + pez
+dificil: equilibrio + mar, derrota + abrazo, aire + miedo, récord + segundo, soledad + ruta, fuerza + silencio, trampa + medalla, viento + brazo
+[futbol]
+facil: fútbol + arco, Argentina + Barcelona, camiseta + diez, pelota + red, árbitro + silbato, tarjeta + falta, hinchada + bandera, copa + campeón, arquero + guantes, penal + nervios, estadio + domingo, botines + barro, mundial + figurita
+media: Uruguay + 1950, Peñarol + Nacional, Boca + River, mano + inglés, asado + partido, radio + domingo, lluvia + cancha, barrio + arco, abuelo + camiseta, lesión + rodilla, Suárez + mordida, vuvuzela + África, empate + bronca
+dificil: silencio + Maracaná, lágrima + final, zurda + barrilete, promesa + ascenso, cábala + sillón, traición + camiseta, pelota + corazón, gloria + potrero
+[peliculas]
+facil: barco + iceberg, mago + anteojos, león + rey, araña + traje, dinosaurio + isla, muñeco + vaquero, tiburón + playa, pochoclo + oscuridad, ogro + burro, murciélago + ciudad, nieve + hermanas, boxeador + escalera
+media: globo + casa, látigo + sombrero, auto + tiempo, pastilla + realidad, mafia + familia, pirata + ron, Navidad + ladrones, banco + bombones, pez + padre, gorila + edificio, robot + futuro, casa + fantasma
+dificil: ducha + cuchillo, sueño + ciudad, hotel + hacha, whisky + soledad, beso + aeropuerto, payaso + alcantarilla, espejo + bruja, pelota + isla, muñeca + maldición
+[series]
+facil: barril + vecindad, rosquilla + sillón, esponja + mar, café + amigos, perro + misterio, espada + Z, gato + persecución, piedra + dinosaurio
+media: máscara + banco, trono + dragón, química + desierto, isla + avión, bicicleta + monstruo, oficina + cámara, bastón + hospital, zapatería + sillón, casa + votos, cocina + jurado
+dificil: gorra + navaja, bosque + tarta, pantalla + pesadilla, nieve + antiparras, nada + departamento, ajedrez + orfanato
+[musica]
+facil: guitarra + fogón, piano + teclas, micrófono + escenario, tambor + carnaval, baile + pareja, radio + auto, coro + iglesia, auriculares + colectivo, disco + noche, concierto + multitud, violín + orquesta, silla + cumpleaños
+media: tango + bandoneón, vinilo + abuelo, ducha + canción, casamiento + vals, balcón + serenata, rock + campera, playa + ukelele, saxo + noche, letra + ex, celular + encendedor, murga + verano, tambor + Montevideo
+dificil: silencio + final, armónica + tren, bis + gritos, vela + piano, sirena + canto, corazón + bombo, lluvia + techo, metrónomo + paciencia
+[objetos]
+facil: aguja + hilo, martillo + clavo, lápiz + papel, taza + cuchara, zapato + cordón, reloj + pared, escoba + piso, plato + tenedor, toalla + ducha, libro + anteojos, vela + apagón, tijera + papel, llave + candado, peine + espejo
+media: valija + rueda, sillón + control remoto, imán + heladera, percha + saco, caja + gato, botella + mensaje, linterna + carpa, dado + suerte, billetera + colectivo, cortina + sol, naipe + truco, lupa + huella, cuadro + clavo, frazada + película
+dificil: ancla + tatuaje, máscara + verdad, reloj + arena, paraguas + bastón, vela + deseo, marioneta + poder, dedal + abuela, espejo + pintura, engranaje + cerebro, amuleto + examen
+[profesiones]
+facil: fuego + camión, diente + silla, tiza + pizarrón, harina + horno, tijera + pelo, avión + uniforme, perro + consultorio, casco + ladrillo, delantal + cuchillo, bandeja + propina, semilla + tractor, cohete + casco
+media: diván + sueño, martillo + ley, silbato + pileta, galera + conejo, llave + grasa, micrófono + noticia, nariz + zapato, cámara + casamiento, número + impuesto, bisturí + guardia, código + café, bicicleta + carta
+dificil: hueso + pincel, copa + nariz, abeja + traje, mapa + nube, muñeco + voz, firma + sello, lupa + reloj, facón + guitarra
+[naturaleza]
+facil: nube + agua, sol + lluvia, mar + arena, árbol + otoño, montaña + nieve, rosa + espina, cielo + estrella, luna + noche, volcán + lava, río + bote, isla + palmera, pasto + picnic, trueno + luz
+media: desierto + agua, cueva + oscuridad, mar + luna, bosque + cabaña, viento + barrilete, atardecer + pareja, trébol + suerte, tormenta + barco, girasol + pintor, niebla + ruta, hongo + casa, cometa + deseo, playa + basura
+dificil: raíz + abuelo, marea + humor, musgo + tiempo, fósil + secreto, glaciar + reloj, aurora + silencio, semilla + idea, ola + memoria, piedra + camino, eclipse + beso
+[tecnologia]
+facil: celular + cargador, internet + cable, robot + cocina, cámara + playa, teclado + música, computadora + trabajo, batería + viaje, foto + espejo, joystick + amigos, mensaje + corazón, pantalla + noche, auricular + reunión
+media: contraseña + olvido, wifi + vecino, GPS + pelea, dron + casamiento, satélite + tormenta, virus + correo, robot + amor, grupo + familia, selfie + baño, visto + azul, impresora + bronca, audio + tía, nube + fotos
+dificil: algoritmo + destino, holograma + recuerdo, cohete + soledad, código + poema, radar + océano, máquina + sueño, píxel + pintura, antena + pensamiento
+[marcas]
+facil: burbuja + Navidad, hamburguesa + payaso, manzana + celular, ladrillo + colores, ratón + castillo, muñeca + rosa, auto + rojo, serie + sofá, pipa + zapatilla, avellana + pan
+media: bigote + tubería, café + vaso, sirena + café, moto + campera, mueble + instrucciones, reloj + lujo, toro + energía, lapicera + tapa, alfajor + mar, foto + instantánea, buscador + duda
+dificil: perfume + revista, tupper + suegra, neumático + restaurante, corona + muñeca izquierda, paquete + puerta, afeitadora + padre
+[cultura]
+facil: rey + corona, pirata + barco, bruja + escoba, vampiro + noche, castillo + princesa, circo + payaso, Navidad + árbol, museo + cuadro, faraón + pirámide, huevo + chocolate, camello + zapatos, dragón + caballero
+media: molino + caballero, nena + sopa, manzana + gravedad, oreja + girasol, balcón + veneno, sonrisa + museo, caballo + madera, vino + poeta, sirena + marinero, zapato + medianoche, rayo + monstruo, ceja + flor, exilio + mate
+dificil: laberinto + hilo, biblioteca + infinito, espejo + serpiente, oficina + poesía, ruina + turista, refrán + abuela, acertijo + esfinge, isla + hundida, máscara + carnaval, estatua + brazo

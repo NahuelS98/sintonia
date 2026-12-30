@@ -1,0 +1,314 @@
+# Una pregunta por línea debajo de su categoría
+[vida cotidiana]
+¿Quién de los dos apaga la luz a la noche?
+¿Qué es lo primero que hacemos al despertarnos?
+¿Qué tarea de la casa odiamos los dos?
+¿Quién se queda siempre con la frazada?
+¿Qué cosa perdemos todo el tiempo?
+¿Qué hacemos un domingo de lluvia?
+¿A qué hora nos dormimos un sábado?
+¿Qué compramos siempre en el súper aunque no haga falta?
+¿Quién tarda más en el baño?
+¿Qué objeto de casa está roto y nunca arreglamos?
+¿En qué lugar de la casa pasamos más tiempo?
+¿Quién maneja el control remoto?
+¿Por qué motivo tonto discutimos más?
+¿Qué aplicación usamos más por día?
+¿Quién se olvida más de las cosas?
+¿Qué día de la semana nos gusta más?
+¿Quién saca la basura?
+¿Qué mueble nos falta en casa?
+¿Qué hay siempre arriba de la mesa?
+¿Quién se levanta primero?
+¿Qué hacemos cuando se corta la luz?
+¿Qué ruido nos molesta más?
+¿Quién cocina mejor?
+¿Qué prenda tenemos los dos repetida?
+¿Qué compraríamos para nuestro hogar?
+[comidas]
+¿Qué pediríamos para cenar un viernes?
+¿Qué comida nunca falta en nuestra casa?
+¿Cuál es nuestro postre favorito para compartir?
+¿Qué gusto de helado pedimos siempre?
+¿Qué gusto de pizza elegimos?
+¿Qué comida no comeríamos nunca?
+¿Qué tomamos con el desayuno?
+¿Qué plato nos sale mejor?
+¿Qué picamos mientras miramos una película?
+¿Qué llevamos a un asado?
+¿Qué cocinaríamos para impresionar a una visita?
+¿Qué verdura evitamos los dos?
+¿Qué comeríamos todos los días sin cansarnos?
+¿Qué hay en el fondo de nuestra heladera?
+¿Qué bebida pedimos en un bar?
+¿Qué comida nos recuerda a la infancia?
+¿Dulce o salado?
+¿Qué pedimos cuando no queremos cocinar?
+¿Qué relleno de empanada elegimos?
+¿Qué fruta compramos más?
+¿Qué comida nos salió horrible una vez?
+¿Qué desayunaríamos en un hotel?
+¿Qué le ponemos a las papas fritas?
+¿Qué torta elegimos para un cumpleaños?
+¿Qué comida pediríamos en nuestra última cena?
+[viajes]
+¿Qué país visitaríamos mañana?
+¿Dónde pasaríamos nuestras próximas vacaciones?
+¿Playa o montaña?
+¿Qué nos olvidamos siempre al armar la valija?
+¿Cuál fue nuestro mejor viaje?
+¿Qué ciudad nos gustaría conocer juntos?
+¿En qué medio de transporte viajaríamos?
+¿Qué llevaríamos a una isla desierta?
+¿Quién maneja en la ruta?
+¿Qué comemos en la ruta?
+¿A qué lugar no volveríamos?
+¿Hotel, carpa o cabaña?
+¿Qué recuerdo compramos en los viajes?
+¿A qué país nos mudaríamos?
+¿Qué monumento nos sacaría una foto juntos?
+¿Quién arma mejor la valija?
+¿Cuántos días duraría nuestro viaje ideal?
+¿Qué mes elegiríamos para viajar?
+¿Con quién nunca nos iríamos de viaje?
+¿Qué haríamos el primer día en la playa?
+¿A qué ciudad iríamos por un fin de semana?
+¿Qué música ponemos en la ruta?
+¿Qué deporte probaríamos en vacaciones?
+¿Qué lugar cercano todavía no conocemos?
+¿Quién se pierde más fácil en una ciudad nueva?
+[recuerdos]
+¿Dónde nos conocimos?
+¿Dónde fue nuestra primera salida?
+¿Qué comimos en nuestra primera salida?
+¿En qué mes nos conocimos?
+¿Quién habló primero?
+¿Cuál fue el primer regalo que nos hicimos?
+¿Qué día nos reímos más fuerte?
+¿Qué canción nos recuerda al principio?
+¿Qué película vimos primero juntos?
+¿Quién estaba más nervioso al principio?
+¿Qué llevábamos puesto el día que nos conocimos?
+¿Cuál fue nuestro peor plan?
+¿Qué foto nuestra es la mejor?
+¿Quién dijo te quiero primero?
+¿Qué lugar es especial para nosotros?
+¿Cuál fue nuestra primera discusión?
+¿Qué estación del año nos trae más recuerdos?
+¿Qué objeto guardamos de recuerdo?
+¿Quién nos presentó?
+¿Qué festejo recordamos más?
+¿Qué nos dio más vergüenza?
+¿Qué anécdota contamos siempre?
+¿Qué palabra usamos solo nosotros?
+¿Qué hicimos en el último cumpleaños?
+¿Qué extrañamos de cuando nos conocimos?
+[gustos]
+¿Qué color pintaríamos en el living?
+¿Qué mascota adoptaríamos?
+¿Qué nombre le pondríamos a un perro?
+¿Qué estación del año preferimos?
+¿Qué deporte miramos juntos?
+¿Qué juego de mesa jugamos?
+¿Qué flor nos gusta más?
+¿Té, café o mate?
+¿Qué perfume o aroma nos encanta?
+¿Qué día del año disfrutamos más?
+¿Qué personaje famoso nos cae bien?
+¿Qué famoso nos cae mal?
+¿Qué superpoder elegiríamos?
+¿Qué nombre le pondríamos a un gato?
+¿Qué auto tendríamos?
+¿Qué época de la historia visitaríamos?
+¿Qué hobby compartimos?
+¿Qué animal nos representa?
+¿Qué ropa nos gusta más del otro?
+¿Madrugar o trasnochar?
+¿Qué tienda nos vacía la billetera?
+¿Qué número elegiríamos?
+¿Qué equipo alentamos?
+¿Qué disfraz usaríamos juntos?
+¿Campo o ciudad?
+[películas]
+¿Qué película volveríamos a ver juntos?
+¿Qué género de película elegimos?
+¿Qué película nos hizo llorar?
+¿Qué serie miramos completa?
+¿Qué serie abandonamos?
+¿Quién se duerme primero en una película?
+¿Qué actor haría de vos en nuestra película?
+¿Qué actriz nos encanta?
+¿Qué película infantil preferimos?
+¿Qué villano nos cae bien?
+¿Cómo se llamaría nuestra película?
+¿Qué película nos dio miedo?
+¿Qué comemos en el cine?
+¿Qué superhéroe elegimos?
+¿En qué película viviríamos?
+¿Qué final nos decepcionó?
+¿Qué saga veríamos entera un fin de semana?
+¿Qué comedia nos hace reír siempre?
+¿Qué personaje se parece a nosotros?
+¿Quién elige la película?
+¿Doblada o subtitulada?
+¿Qué dibujito mirábamos de chicos?
+¿Qué clásico nunca vimos?
+¿De qué género sería nuestra historia?
+¿Qué serie recomendamos a todo el mundo?
+[música]
+¿Cuál es nuestra canción?
+¿Qué canción cantamos en el auto?
+¿Qué banda iríamos a ver juntos?
+¿Qué género ponemos en una fiesta?
+¿Quién baila mejor?
+¿Qué canción no soportamos más?
+¿Qué cantante escuchamos los domingos?
+¿Qué canción cantaríamos en un karaoke?
+¿Quién canta peor?
+¿Qué instrumento aprenderíamos?
+¿Con qué canción nos casaríamos?
+¿Qué música ponemos para limpiar?
+¿Qué canción nos pone tristes?
+¿Qué banda le gusta a uno y al otro no?
+¿Cuál fue nuestro primer recital?
+¿Qué música ponemos para cocinar?
+¿Qué canción sería nuestro despertador?
+¿Cómo se llamaría nuestra banda?
+¿Qué canción de la infancia recordamos?
+¿Qué ritmo nos hace bailar?
+¿Quién elige la música?
+¿Qué canción nos sabemos entera?
+¿Qué artista ya no está y nos hubiera gustado ver?
+¿Qué música ponemos para dormir?
+¿Qué disco nos llevaríamos a una isla?
+[futuro]
+¿Dónde viviríamos dentro de diez años?
+¿Cuántas mascotas vamos a tener?
+¿Qué haríamos al jubilarnos?
+¿Casa o apartamento?
+¿Qué negocio pondríamos juntos?
+¿Qué aprenderíamos el año que viene?
+¿Qué vamos a estar haciendo en Año Nuevo?
+¿Quién va a tener más canas?
+¿Qué costumbre no vamos a cambiar nunca?
+¿Qué compra grande haríamos primero?
+¿Qué invento nos gustaría que exista?
+¿Quién va a ser más cascarrabias de viejo?
+¿Qué festejaríamos a lo grande?
+¿En qué trabajaríamos si cambiáramos de rubro?
+¿Qué idioma aprenderíamos?
+¿Qué sueño tenemos pendiente?
+¿Cómo sería el jardín de nuestra casa?
+¿Qué vamos a extrañar de esta época?
+¿Qué cosa vamos a seguir discutiendo a los ochenta?
+¿Qué nos gustaría festejar el año que viene?
+¿Playa, campo o ciudad para vivir de viejos?
+¿Qué le contaríamos a un nieto?
+¿Qué prometemos siempre y nunca hacemos?
+¿Qué cambiaríamos de nuestra casa?
+¿Qué regalo nos haríamos en el próximo aniversario?
+[planes]
+¿Cuál es nuestro plan ideal de sábado?
+¿A dónde iríamos esta noche?
+¿Qué haríamos con un día libre inesperado?
+¿Qué plan gratis disfrutamos más?
+¿A quién invitaríamos a cenar?
+¿Qué haríamos en un día de playa?
+¿Qué plan rechazamos siempre?
+¿Salir o quedarnos en casa?
+¿Qué plan haríamos con mucho frío?
+¿A qué hora empieza una buena salida?
+¿Qué cocinaríamos juntos hoy?
+¿Qué haríamos en una noche sin celulares?
+¿Qué clase tomaríamos juntos?
+¿Qué museo o lugar visitaríamos?
+¿Qué plan haríamos con amigos?
+¿A qué espectáculo iríamos?
+¿Qué haríamos en un picnic?
+¿Quién organiza los planes?
+¿Quién cancela los planes?
+¿Qué haríamos un lunes feriado?
+¿Dónde festejaríamos un cumpleaños?
+¿Qué haríamos si llueve en vacaciones?
+¿Qué plan nos queda pendiente hace meses?
+¿Qué llevamos siempre cuando salimos?
+¿Qué haríamos para celebrar una buena noticia?
+[situaciones hipotéticas]
+¿Qué haríamos si ganáramos la lotería?
+¿Qué salvaríamos primero en un incendio?
+¿Dónde nos esconderíamos de los zombis?
+¿Quién sobreviviría más en una isla desierta?
+¿Qué haríamos si fuéramos invisibles por un día?
+¿A qué año viajaríamos con una máquina del tiempo?
+¿Qué animal seríamos?
+¿Qué haríamos si se cortara internet una semana?
+¿Qué pediríamos a un genio?
+¿Qué haríamos si encontráramos una valija con plata?
+¿Quién sería el primero en gritar en una casa embrujada?
+¿Qué cocinaríamos en un concurso de televisión?
+¿Qué haríamos en el último día del mundo?
+¿En qué programa de televisión participaríamos?
+¿Qué haríamos si nos quedáramos encerrados en un ascensor?
+¿Qué nombre tendría nuestro barco?
+¿Qué ley inventaríamos?
+¿A qué famoso invitaríamos a comer?
+¿Qué robaríamos en un museo de película?
+¿Quién sería el jefe si trabajáramos juntos?
+¿Qué llevaríamos a la Luna?
+¿Qué haríamos si cambiáramos de cuerpo?
+¿Qué comida prohibiríamos?
+¿Qué venderíamos si tuviéramos un puesto en la feria?
+¿Qué haríamos si apareciera un extraterrestre?
+[preguntas divertidas]
+¿Quién ronca más?
+¿Quién es más celoso de su comida?
+¿Qué apodo nos da vergüenza?
+¿Quién miente peor?
+¿Quién llora más con las películas?
+¿Quién se ríe en el peor momento?
+¿Qué emoji usamos más?
+¿Quién deja más platos sin lavar?
+¿Qué mala costumbre tenemos los dos?
+¿Quién gana una pulseada?
+¿Quién le tiene más miedo a las cucarachas?
+¿Qué compra inútil hicimos?
+¿Quién pide "un poquito" y se come todo?
+¿Quién revisa más el celular?
+¿Quién llega siempre tarde?
+¿Quién hace peores chistes?
+¿Qué parte del cuerpo nos da más cosquillas?
+¿Quién tiene los pies más fríos?
+¿Qué excusa usamos para no salir?
+¿Quién sería peor en un karaoke?
+¿Quién se pierde aun con GPS?
+¿Quién habla dormido?
+¿Qué baile nos sale mal?
+¿Quién se tienta primero?
+¿Qué palabra repetimos demasiado?
+[convivencia]
+¿Quién decide la temperatura del aire?
+¿De qué lado de la cama duerme cada uno?
+¿Quién hace mejor el mate o el café?
+¿Qué cosa del otro tiraríamos a la basura?
+¿Quién tiene más ropa?
+¿Quién plancha?
+¿Quién mata los bichos?
+¿Qué electrodoméstico no podría faltar?
+¿Quién hace las compras?
+¿Quién atiende cuando tocan timbre?
+¿Qué planta tenemos o tendríamos?
+¿Quién deja las luces prendidas?
+¿Qué prenda aparece siempre tirada?
+¿Quién gana las discusiones?
+¿Quién pide perdón primero?
+¿Qué hay en la mesa de luz?
+¿Quién usa más agua caliente?
+¿Quién habla más por teléfono?
+¿Qué vecino recordamos más?
+¿Quién cuida mejor las plantas?
+¿Qué regla de la casa rompemos siempre?
+¿Quién arregla lo que se rompe?
+¿Qué cajón está siempre desordenado?
+¿Quién se queja más del frío?
+¿Qué es lo mejor de vivir o estar juntos?
+¿Qué día limpiamos la casa?

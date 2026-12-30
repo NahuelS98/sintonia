@@ -1,0 +1,66 @@
+# Una sección por categoría. En cada línea: dificultad: palabra, palabra, palabra
+# Para sumar palabras: agregalas acá y corré  npm run banco
+[general]
+facil: amor, amigo, familia, casa, noche, día, mañana, fiesta, regalo, cumpleaños, verano, invierno, otoño, primavera, sueño, risa, beso, abrazo, juego, viaje, calle, barrio, escuela, trabajo, dinero, luz, color, fuego, agua, aire, tierra, frío, calor, bebé, abuela, hermano, vecino, domingo, vacaciones, siesta, playa, camino, puerta, cocina, baño, jardín, patio, techo, cama, ropa
+media: secreto, silencio, sorpresa, suerte, miedo, sombra, espejo, eco, promesa, mentira, chiste, rutina, apuro, paciencia, costumbre, recreo, mudanza, feriado, aniversario, casamiento, reunión, cita, chisme, herencia, travesura, aventura, tesoro, misterio, laberinto, puente, esquina, vereda, semáforo, sótano, altillo, balcón, escalera, pasillo, ascensor, mercado
+dificil: nostalgia, destino, azar, equilibrio, coincidencia, frontera, umbral, vértigo, intuición, paradoja, ausencia, olvido, eternidad, presagio, tregua, vínculo, brújula, espejismo, insomnio, déjà vu
+[animales]
+facil: perro, gato, vaca, caballo, gallina, pato, chancho, oveja, conejo, ratón, león, tigre, elefante, jirafa, mono, oso, lobo, zorro, serpiente, tortuga, pez, tiburón, ballena, delfín, pájaro, loro, abeja, hormiga, mariposa, araña, mosca, mosquito, rana, sapo, burro, cebra
+media: pingüino, foca, pulpo, cangrejo, medusa, caracol, murciélago, búho, águila, cóndor, flamenco, avestruz, pavo real, canguro, koala, panda, hipopótamo, rinoceronte, cocodrilo, camello, llama, ardilla, castor, erizo, mulita, carpincho, puma, yaguareté, luciérnaga, grillo
+dificil: ornitorrinco, camaleón, axolote, perezoso, suricata, mantis, ciempiés, hornero, ñandú, tero, comadreja, escarabajo, salamandra, libélula
+[comidas]
+facil: pan, queso, leche, huevo, arroz, pizza, pasta, asado, milanesa, empanada, hamburguesa, pancho, papa, tomate, lechuga, zanahoria, manzana, banana, naranja, limón, frutilla, uva, sandía, helado, chocolate, torta, galletita, caramelo, café, té, mate, jugo, sopa, ensalada, pollo, miel, azúcar, sal, manteca, mermelada
+media: dulce de leche, alfajor, chivito, faina, provolone, chorizo, morcilla, locro, guiso, polenta, ravioles, ñoquis, lasaña, sushi, tacos, ceviche, paella, tortilla, flan, budín, pascualina, medialuna, churro, tostada, palta, cebolla, ajo, pimienta, mostaza, mayonesa, ketchup, aceituna, nuez, maní, canela, vainilla
+dificil: azafrán, trufa, alcaparra, jengibre, chimichurri, vinagre, levadura, almíbar, merengue, garrapiñada
+[paises]
+facil: Argentina, Uruguay, Brasil, Chile, Paraguay, Bolivia, Perú, Colombia, México, España, Italia, Francia, Alemania, Inglaterra, Estados Unidos, Japón, China, Rusia, Canadá, Australia, Egipto, Portugal, Grecia, India, Cuba, Venezuela, Ecuador
+media: Suiza, Suecia, Noruega, Holanda, Bélgica, Irlanda, Escocia, Turquía, Marruecos, Sudáfrica, Tailandia, Corea, Jamaica, Panamá, Croacia, Polonia, Austria, Dinamarca, Finlandia, Islandia, Nueva Zelanda, Vietnam, Costa Rica, Qatar
+dificil: Madagascar, Nepal, Mongolia, Senegal, Camerún, Luxemburgo, Mónaco, Malta, Filipinas, Indonesia, Kenia, Hungría
+[ciudades]
+facil: Buenos Aires, Montevideo, Madrid, Barcelona, París, Roma, Londres, Nueva York, Miami, Río de Janeiro, Rosario, Córdoba, Mendoza, Punta del Este, Bariloche, Mar del Plata, Tokio, Venecia
+media: Colonia, Salto, Piriápolis, Ushuaia, Salta, Tigre, Santiago, Lima, Bogotá, Cancún, Las Vegas, Los Ángeles, San Francisco, Berlín, Ámsterdam, Lisboa, Atenas, Moscú, Pekín, Dubái, Florencia, Milán, Nápoles, Sevilla, Praga, Viena, Sídney
+dificil: Estambul, Cusco, Cartagena, La Habana, Marrakech, El Cairo, Singapur, Hong Kong, Nueva Orleans, Edimburgo, Budapest, Copenhague, Estocolmo, Reikiavik, Pompeya
+[deportes]
+facil: tenis, básquet, vóley, natación, boxeo, ciclismo, atletismo, rugby, hockey, handball, golf, surf, esquí, karate, yoga, gimnasio, carrera, maratón, raqueta, medalla, trofeo, entrenador, equipo, patín, skate
+media: pádel, judo, esgrima, remo, vela, escalada, automovilismo, gimnasia, triatlón, béisbol, polo, equitación, ping pong, bowling, buceo, paracaidismo, podio, silbato, cronómetro, Olimpíadas, récord, trampolín, red, vestuario, precalentamiento
+dificil: jabalina, waterpolo, bádminton, curling, arquería, salto con garrocha, relevo, sumo, ajedrez, kayak, decatlón, taekwondo
+[futbol]
+facil: pelota, gol, arco, arquero, árbitro, penal, hinchada, camiseta, botines, cancha, estadio, tribuna, delantero, defensor, capitán, técnico, mundial, copa, campeón, selección, clásico, tarjeta roja, tiro libre, córner, offside
+media: Maradona, Messi, Suárez, Forlán, Cavani, Pelé, Peñarol, Nacional, Boca, River, potrero, vuvuzela, bombo, bandera, gambeta, caño, chilena, rabona, taquito, volante, enganche, suplente, alargue, empate, descenso, picado
+dificil: Maracanazo, Centenario, Bombonera, garra charrúa, catenaccio, vaselina, palomita, pared, pique corto, chanfle, paredón, contragolpe
+[peliculas]
+facil: Titanic, Shrek, Batman, Harry Potter, Star Wars, Toy Story, Rey León, Frozen, Spiderman, Superman, Avatar, Rocky, King Kong, Tiburones, pochoclo, cine, actor, actriz, director, pantalla, estreno, comedia, terror, héroe, villano
+media: Matrix, El Padrino, Jurassic Park, Terminator, Indiana Jones, Gladiador, Volver al Futuro, Mi Pobre Angelito, Relatos Salvajes, Nueve Reinas, Piratas del Caribe, James Bond, Rápido y Furioso, Forrest Gump, Buscando a Nemo, Coco, Up, Óscar, claqueta, tráiler, doblaje, subtítulos, guion, secuela, extra
+dificil: Casablanca, Psicosis, El Resplandor, Pulp Fiction, Inception, Whisky, Metegol, El Secreto de sus Ojos, travelling, maquillaje, taquilla, cameo, banda sonora
+[series]
+facil: Los Simpson, Friends, El Chavo, Casados con Hijos, Pokémon, Dragon Ball, Bob Esponja, novela, episodio, temporada, control remoto, sillón, maratón de series, dibujitos, televisor, spoiler
+media: Breaking Bad, Game of Thrones, La Casa de Papel, Stranger Things, The Office, Lost, Los Simuladores, El Zorro, Scooby Doo, Los Picapiedra, Tom y Jerry, Doctor House, Sex and the City, El Encargado, Gran Hermano, MasterChef, detective, hospital, zombi, dragón, final
+dificil: Black Mirror, Peaky Blinders, Twin Peaks, Okupas, Seinfeld, El Eternauta, piloto, protagonista, cliffhanger, narrador, flashback
+[musica]
+facil: guitarra, piano, batería, violín, flauta, canción, cantante, concierto, micrófono, parlante, baile, tango, cumbia, rock, folclore, murga, candombe, radio, disco, ritmo, coro, karaoke, tambor, trompeta, auriculares
+media: reguetón, salsa, bachata, jazz, blues, ópera, rap, trap, bandoneón, saxofón, armónica, acordeón, arpa, ukelele, maracas, pandereta, vinilo, letra, estribillo, recital, orquesta, DJ, Gardel, Charly García, Shakira, Beatles, Queen, Soda Stereo
+dificil: partitura, metrónomo, diapasón, contrabajo, serenata, milonga, payada, silbido, armonía, bossa nova, comparsa, bis
+[objetos]
+facil: silla, mesa, lámpara, reloj, llave, tijera, lápiz, cuaderno, libro, vaso, plato, cuchillo, tenedor, cuchara, botella, taza, olla, almohada, frazada, sábana, peine, toalla, jabón, paraguas, mochila, valija, zapato, anteojos, anillo, collar, caja, bolsa, vela, escoba, martillo, clavo, muñeca, globo, moneda, billetera
+media: heladera, lavarropas, microondas, plancha, licuadora, ventilador, estufa, termo, bombilla, parrilla, sombrilla, linterna, candado, imán, lupa, telescopio, calendario, cuadro, florero, alfombra, cortina, percha, botón, aguja, hilo, tornillo, cinta, sobre, estampilla, dado, naipe, máscara, bastón, abanico
+dificil: ancla, reloj de arena, caleidoscopio, engranaje, dedal, candelabro, embudo, pergamino, pluma, yunque, amuleto, marioneta
+[profesiones]
+facil: médico, maestra, bombero, policía, cocinero, enfermera, carpintero, plomero, electricista, abogado, dentista, peluquero, mozo, taxista, piloto de avión, pintor, músico, panadero, carnicero, jardinero, granjero, veterinario, astronauta
+media: arquitecto, ingeniera, contador, psicóloga, periodista, fotógrafo, programadora, diseñador, científico, escritor, juez, cartero, albañil, mecánico, costurera, marinero, guardavidas, azafata, mago, payaso, bibliotecaria, farmacéutico, verdulero, cajera
+dificil: relojero, cerrajero, luthier, arqueóloga, buzo, sommelier, escribano, apicultor, meteoróloga, domador, ventrílocuo, traductora, gaucho
+[naturaleza]
+facil: sol, luna, estrella, mar, río, montaña, árbol, flor, hoja, pasto, arena, piedra, nube, lluvia, nieve, viento, tormenta, rayo, trueno, arcoíris, bosque, selva, campo, lago, isla, cielo, rosa, girasol, ola, hielo
+media: volcán, cascada, desierto, cueva, glaciar, acantilado, pradera, oasis, terremoto, huracán, tornado, granizo, niebla, rocío, helada, amanecer, atardecer, eclipse, cometa, planeta, cactus, palmera, eucalipto, ceibo, jacarandá, ombú, trébol, hongo, semilla, raíz, coral, laguna
+dificil: aurora boreal, marea, géiser, musgo, pantano, constelación, galaxia, fósil, médano, estuario, sudestada, enredadera
+[tecnologia]
+facil: celular, computadora, internet, wifi, robot, cámara, teclado, mouse, cargador, aplicación, videojuego, mensaje, foto, video, contraseña, impresora, pila, cable, enchufe, tablet, joystick
+media: satélite, dron, inteligencia artificial, código, virus, pantalla táctil, router, bluetooth, GPS, antena, nube digital, servidor, algoritmo, selfie, emoji, notificación, streaming, podcast, realidad virtual, batería externa, panel solar, cohete, láser, chip
+dificil: holograma, hacker, píxel, circuito, criptomoneda, telégrafo, cápsula, prototipo, máquina del tiempo, frecuencia, radar, simulador
+[marcas]
+facil: Coca Cola, McDonald's, Nike, Adidas, Apple, Google, YouTube, Netflix, Disney, WhatsApp, Instagram, TikTok, Lego, Barbie, Ferrari, Toyota, Nintendo, PlayStation
+media: Pepsi, Samsung, Microsoft, Amazon, Spotify, Starbucks, Puma deportiva, Ford, Fiat, Volkswagen, Rolex, Ikea, Conaprole, Quilmes, Pilsen, Arcor, Havanna, Mercado Libre, Bic, Nivea, Colgate, Nutella
+dificil: Harley Davidson, Chanel, Gucci, Red Bull, Tupperware, Polaroid, Kodak, Gillette, Michelin, Tesla
+[cultura]
+facil: museo, teatro, circo, carnaval, Navidad, Pascua, Reyes Magos, Papá Noel, pirámide, castillo, rey, reina, princesa, pirata, mapa, historia, poema, cuento, estatua, iglesia, Halloween
+media: Mona Lisa, Don Quijote, Mafalda, Frankenstein, Drácula, Romeo y Julieta, Torre Eiffel, Coliseo, Machu Picchu, Estatua de la Libertad, Muralla China, Obelisco, Einstein, Cleopatra, Napoleón, Picasso, Van Gogh, Frida Kahlo, sirena, unicornio, vampiro, fantasma, bruja, momia, vikingo, samurái, gladiador romano
+dificil: Atlántida, Troya, Medusa griega, minotauro, jeroglífico, esfinge, renacimiento, mitología, Benedetti, Borges, Galeano, refrán, leyenda, acertijo

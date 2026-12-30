@@ -1,0 +1,214 @@
+[general]
+¿Qué es lo primero que mirás al levantarte?
+¿Qué cosa siempre se pierde?
+¿Qué hay en toda cartera o mochila?
+¿Qué da más vergüenza?
+¿Qué no puede faltar en una casa?
+¿Qué hace la gente en el ascensor?
+¿Qué se compra a último momento?
+¿Qué regalo recibe todo el mundo?
+¿Qué se rompe siempre en una mudanza?
+¿Qué te despierta de noche?
+¿Qué se guarda por las dudas y nunca se usa?
+¿Qué hay debajo de la cama?
+¿Qué decís cuando te golpeás el dedo chico?
+¿Qué color tiene la felicidad?
+¿Qué día de la semana es el peor?
+¿Qué mes es el mejor?
+¿Qué se hace en una sala de espera?
+¿Qué huele mejor en el mundo?
+¿Qué ruido es insoportable?
+¿Qué cosa pide prestada un vecino?
+¿Qué se le pide a un genio?
+¿Qué excusa se usa para llegar tarde?
+¿Qué te olvidás siempre al salir de casa?
+¿Qué se hace un domingo a la tarde?
+¿Qué cosa cuesta más dejar?
+[comidas]
+¿Qué comida une a todo el mundo?
+¿Qué gusto de helado es el mejor?
+¿Qué no puede faltar en un asado?
+¿Qué lleva una buena hamburguesa?
+¿Qué ingrediente arruina una pizza?
+¿Qué se desayuna un domingo?
+¿Qué comida te levanta el ánimo?
+¿Qué verdura odian los niños?
+¿Qué se come en un cumpleaños infantil?
+¿Qué se come en el cine?
+¿Qué comida se hace cuando no hay plata?
+¿Qué fruta es la más rica?
+¿Qué se le pone a un pancho?
+¿Qué bebida acompaña una pizza?
+¿Qué relleno de empanada gana siempre?
+¿Qué se come con mate?
+¿Qué se cocina en un día frío?
+¿Qué comida mancha más?
+¿Qué postre pide todo el mundo?
+¿Qué olor sale de una panadería?
+[viajes]
+¿Qué ciudad es la más romántica?
+¿Qué es lo primero que ponés en la valija?
+¿Qué se compra en un aeropuerto?
+¿Qué país tiene la mejor comida?
+¿Qué lleva todo el mundo a la playa?
+¿Qué se hace en la ruta para no aburrirse?
+¿Qué destino está sobrevalorado?
+¿Qué se pierde siempre en un viaje?
+¿Qué foto saca todo turista?
+¿Qué medio de transporte es el más cómodo?
+¿Qué país tiene la gente más alegre?
+¿Qué llevarías a una isla desierta?
+¿Qué lugar da más miedo de noche?
+¿Qué se roba la gente de los hoteles?
+¿Qué monumento conoce todo el mundo?
+[animales]
+¿Qué animal es el más inteligente?
+¿Qué animal da más miedo?
+¿Qué animal sería un buen jefe?
+¿Qué animal es el más vago?
+¿Qué nombre tiene todo perro?
+¿Qué animal te gustaría montar?
+¿Qué bicho es el peor?
+¿Qué animal sería tu guardaespaldas?
+¿Qué animal es el más tierno?
+¿Qué animal hace más ruido?
+¿Qué animal ganaría un concurso de baile?
+¿Qué animal guarda mejor los secretos?
+¿Qué animal vive mejor?
+¿Qué animal del zoológico visitás primero?
+¿Qué animal extinto traerías de vuelta?
+[entretenimiento]
+¿Qué película vio todo el mundo?
+¿Qué canción suena en toda fiesta?
+¿Qué superhéroe es el mejor?
+¿Qué superpoder es el más útil?
+¿Qué serie recomendaría cualquiera?
+¿Qué villano es el más famoso?
+¿Qué instrumento es el más difícil?
+¿Qué juego de mesa rompe amistades?
+¿Qué dibujito marcó tu infancia?
+¿Qué cantante conoce tu abuela?
+¿Qué deporte es el más aburrido de mirar?
+¿Qué deporte es el más difícil?
+¿Qué personaje invitarías a cenar?
+¿Qué famoso sería buen presidente de un club?
+¿Qué canción se canta en la ducha?
+¿Qué película hace llorar a cualquiera?
+¿Qué videojuego conoce todo el mundo?
+¿Qué disfraz se repite en toda fiesta?
+¿Qué cuento sabe todo el mundo?
+¿Qué baile sale siempre mal?
+[fútbol]
+¿Quién es el mejor jugador de la historia?
+¿Qué se grita en un gol?
+¿Qué selección juega más lindo?
+¿Qué se come en la cancha?
+¿Qué número de camiseta es el mejor?
+¿Qué se le grita al árbitro?
+¿Qué puesto es el más difícil?
+¿Qué cábala tiene todo hincha?
+¿Qué estadio es el más famoso?
+¿Qué país gana el próximo Mundial?
+¿Qué color de camiseta es el más lindo?
+¿Qué duele más: un penal errado o qué otra cosa?
+¿Qué se hace en el entretiempo?
+¿Qué jugador tiene el peor carácter?
+¿Qué se rompe jugando en el patio?
+[infancia]
+¿A qué jugabas en el recreo?
+¿Qué golosina comías de chico?
+¿Qué materia era la peor?
+¿Qué te decía siempre tu madre?
+¿Qué querías ser de grande?
+¿Qué te daba miedo de chico?
+¿Qué juguete tenía todo el mundo?
+¿Qué se le pide a los Reyes Magos?
+¿Qué se vendía en el quiosco de la escuela?
+¿Qué travesura hizo todo el mundo?
+¿Qué excusa se daba por no hacer los deberes?
+¿Qué te cocinaba tu abuela?
+¿Qué llevabas en la mochila?
+¿Qué coleccionabas?
+¿Qué se hacía en las vacaciones de invierno?
+[amigos]
+¿Qué no puede faltar en una juntada?
+¿Qué dice el que llega tarde?
+¿Qué lleva a la fiesta el que no quiere gastar?
+¿Qué se hace a las cuatro de la mañana?
+¿Qué arruina una fiesta?
+¿Qué hace el que se aburre en una reunión?
+¿Qué le perdonás a un amigo?
+¿Qué no le prestarías a nadie?
+¿Qué regalo sirve para cualquiera?
+¿Qué se dice para irse temprano?
+¿Qué tiene todo grupo de WhatsApp?
+¿Qué se juega en una sobremesa?
+¿Qué hace el más vago del grupo en un asado?
+¿Qué se cuenta siempre en una juntada?
+¿Qué es lo mejor de tener amigos?
+[familia]
+¿Qué dice toda abuela?
+¿Qué pregunta incómoda hace una tía?
+¿Qué se discute en Navidad?
+¿Qué regala siempre un abuelo?
+¿Qué guarda una madre para siempre?
+¿Qué cocina el tío del asado?
+¿Qué se rompe en una reunión familiar?
+¿Qué hace un padre un domingo?
+¿Qué hay en la casa de toda abuela?
+¿Qué pelea tienen siempre los hermanos?
+¿Qué se hace después del almuerzo del domingo?
+¿Qué regalo se recicla?
+¿Quién habla más en una familia?
+¿Qué foto hay en toda casa?
+¿Qué frase dice todo padre?
+[imaginación]
+¿Qué hay adentro de un agujero negro?
+¿Qué llevarías a la Luna?
+¿Qué harías si fueras invisible?
+¿Qué comprarías con un millón de dólares?
+¿A qué época viajarías?
+¿Qué inventarías?
+¿Qué te llevarías en un apocalipsis zombi?
+¿Qué comen los extraterrestres?
+¿Qué sueñan los perros?
+¿De qué se ríen los bebés?
+¿Qué hace Papá Noel en marzo?
+¿Qué guarda un pirata en su cofre?
+¿Qué harías en el último día del mundo?
+¿Qué le preguntarías al futuro?
+¿Qué prohibirías para siempre?
+¿Qué gusto tendría una nube?
+¿Qué profesión tendría un gato?
+¿Qué hay al final del arcoíris?
+¿Qué diría tu heladera si hablara?
+¿Qué cosa debería ser gratis?
+[tecnología]
+¿Qué aplicación borrarías del mundo?
+¿Qué contraseña usa todo el mundo?
+¿Qué hacés cuando no hay wifi?
+¿Qué se busca en Google a las tres de la mañana?
+¿Qué foto sobra en todos los celulares?
+¿Qué emoji es el más usado?
+¿Qué aparato se rompe siempre?
+¿Qué te da bronca de los audios?
+¿Qué haría un robot en tu casa?
+¿Qué se queda sin batería en el peor momento?
+¿Qué objeto va a desaparecer en veinte años?
+¿Qué invento cambió el mundo?
+¿Qué hacías antes de tener celular?
+¿Qué notificación da más alegría?
+¿Qué mensaje da más miedo recibir?
+[trabajo]
+¿Qué excusa se usa para faltar al trabajo?
+¿Qué se roba siempre de la oficina?
+¿Qué frase dice todo jefe?
+¿Qué se hace en una reunión aburrida?
+¿Qué profesión es la más difícil?
+¿Qué trabajo harías gratis?
+¿Qué hay en todo escritorio?
+¿Qué se come en el descanso?
+¿A qué hora rinde menos la gente?
+¿Qué se hace apenas se cobra el sueldo?
+¿Qué día se trabaja menos?
+¿Qué correo nadie quiere recibir?

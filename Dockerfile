@@ -1,0 +1,10 @@
+FROM node:22-slim
+WORKDIR /app
+COPY package*.json ./
+RUN npm ci
+COPY . .
+RUN npm run build && npm prune --omit=dev
+ENV PORT=3000 BASE_DATOS=/datos/sintonia.db
+VOLUME /datos
+EXPOSE 3000
+CMD ["npm", "start"]
